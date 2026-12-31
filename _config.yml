@@ -223,10 +223,6 @@ exclude:
   - purgecss.js
   - "*.config.js"
   - "package*.json"
-  # Unused tab pages
-  - _tabs/archives.md
-  - _tabs/categories.md
-  - _tabs/tags.md
 
 jekyll-archives:
   enabled: [categories, tags]
